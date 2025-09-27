@@ -1,0 +1,47 @@
+{
+  "name": "qq-chat-app",
+  "version": "1.0.0",
+  "description": "A QQ-like chat application built with Electron, Vue 3, and Node.js",
+  "main": "index.js",
+  "private": true,
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "install:all": "npm install && npm install --workspace=packages/server && npm install --workspace=packages/client",
+    "dev": "concurrently \"npm run dev:server\" \"npm run dev:client\"",
+    "dev:server": "npm run dev --workspace=packages/server",
+    "dev:client": "npm run dev --workspace=packages/client",
+    "build": "npm run build --workspace=packages/server && npm run build --workspace=packages/client",
+    "start": "npm run start --workspace=packages/server",
+    "electron": "npm run electron:dev --workspace=packages/client",
+    "electron:build": "npm run electron:build --workspace=packages/client",
+    "test": "npm run test --workspace=packages/server && npm run test:run --workspace=packages/client",
+    "test:server": "npm run test --workspace=packages/server",
+    "test:client": "npm run test:run --workspace=packages/client",
+    "test:coverage": "npm run test:coverage --workspace=packages/server && npm run test:coverage --workspace=packages/client",
+    "lint": "npm run lint --workspace=packages/server && npm run lint --workspace=packages/client",
+    "lint:fix": "npm run lint:fix --workspace=packages/server && npm run lint:fix --workspace=packages/client",
+    "format": "prettier --write \"**/*.{ts,js,vue,json,md}\" --ignore-path .prettierignore",
+    "format:check": "prettier --check \"**/*.{ts,js,vue,json,md}\" --ignore-path .prettierignore",
+    "type-check": "npm run type-check --workspace=packages/server && npm run type-check --workspace=packages/client",
+    "quality": "npm run lint && npm run type-check && npm run format:check && npm run test:coverage"
+  },
+  "keywords": [
+    "chat",
+    "electron",
+    "vue",
+    "nodejs",
+    "socket.io",
+    "sqlite"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "devDependencies": {
+    "@typescript-eslint/eslint-plugin": "^6.21.0",
+    "@typescript-eslint/parser": "^6.21.0",
+    "concurrently": "^8.2.0",
+    "eslint": "^8.57.1",
+    "prettier": "^3.6.2"
+  }
+}

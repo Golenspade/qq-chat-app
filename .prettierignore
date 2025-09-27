@@ -1,0 +1,9 @@
+node_modules/
+dist/
+dist-electron/
+coverage/
+*.log
+.env
+.env.*
+database/
+uploads/

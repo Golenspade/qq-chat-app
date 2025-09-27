@@ -1,0 +1,12 @@
+{"timestamp":"2025-09-13T10:47:17.241Z","level":"ERROR","message":"Test error message"}
+{"timestamp":"2025-09-13T10:47:17.242Z","level":"INFO","message":"Test info message"}
+{"timestamp":"2025-09-13T10:47:17.242Z","level":"WARN","message":"Test warn message"}
+{"timestamp":"2025-09-13T10:47:17.246Z","level":"INFO","message":"Test with metadata","meta":{"userId":123,"action":"test"}}
+{"timestamp":"2025-09-13T10:50:43.592Z","level":"ERROR","message":"Test error message"}
+{"timestamp":"2025-09-13T10:50:43.593Z","level":"INFO","message":"Test info message"}
+{"timestamp":"2025-09-13T10:50:43.594Z","level":"WARN","message":"Test warn message"}
+{"timestamp":"2025-09-13T10:50:43.594Z","level":"INFO","message":"Test with metadata","meta":{"userId":123,"action":"test"}}
+{"timestamp":"2025-09-13T10:51:57.109Z","level":"ERROR","message":"Test error message"}
+{"timestamp":"2025-09-13T10:51:57.111Z","level":"INFO","message":"Test info message"}
+{"timestamp":"2025-09-13T10:51:57.111Z","level":"WARN","message":"Test warn message"}
+{"timestamp":"2025-09-13T10:51:57.112Z","level":"INFO","message":"Test with metadata","meta":{"userId":123,"action":"test"}}
