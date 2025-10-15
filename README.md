@@ -2,8 +2,54 @@
 
 一个基于 Electron + Vue 3 + Node.js 的现代化聊天应用，仿QQ界面设计。
 
+---
 
-> 文档索引： [API 文档](docs/API.md) · [开发指南](docs/DEVELOPMENT.md)
+## 📖 快速导航
+
+### 🎯 我想...
+
+| 需求 | 查看 | 时间 |
+|------|------|------|
+| **30秒启动应用** | [`scripts/start-demo.sh`](scripts/start-demo.sh) | 30秒 |
+| **准备答辩/演示** | [`docs/演示文档/简易部署指南.md`](docs/演示文档/简易部署指南.md) | 15分钟 |
+| **给老师看说明** | [`docs/演示文档/给老师的使用说明.txt`](docs/演示文档/给老师的使用说明.txt) | 3分钟 |
+| **了解项目架构** | [`docs/技术文档/CLAUDE.md`](docs/技术文档/CLAUDE.md) | 20分钟 |
+| **查看API文档** | [`docs/API.md`](docs/API.md) | 按需 |
+
+### 📂 文档分类
+
+```
+docs/
+├── 演示文档/          ⭐ 答辩必看
+│   ├── 快速开始.txt              30秒上手
+│   ├── 给老师的使用说明.txt       直接给老师
+│   ├── 简易部署指南.md           完整演示指南
+│   └── DEMO-DEPLOYMENT.md       详细部署方案
+│
+├── 技术文档/          🔧 深入了解
+│   ├── CLAUDE.md                 项目架构
+│   ├── deployment-test-result.md 测试报告
+│   └── 部署文件说明.md           文档索引
+│
+└── API.md            📡 接口文档
+
+scripts/              ⚡ 一键启动
+├── start-demo.sh     启动服务
+└── stop-demo.sh      停止服务
+```
+
+### 🚀 快速开始
+
+```bash
+# 一键启动（推荐）
+./scripts/start-demo.sh
+
+# 或手动启动
+npm run dev              # 开发模式
+npm run electron         # 桌面应用
+```
+
+---
 
 ## 🚀 技术栈
 
